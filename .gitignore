@@ -30,6 +30,9 @@ todo*
 !.env.example
 wrangler.toml
 
+# 本地发布检查资料，不得提交
+.private/
+
 # macOS-specific files
 .DS_Store
 
