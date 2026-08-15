@@ -1,0 +1,83 @@
+baseURL: "https://iruhh.github.io/"
+defaultContentLanguage: "zh"
+title: "iruhh"
+theme: "PaperMod"
+timeZone: "Asia/Shanghai"
+hasCJKLanguage: true
+enableRobotsTXT: true
+enableEmoji: true
+
+languages:
+  zh:
+    label: "中文"
+    locale: "zh-CN"
+    weight: 1
+
+pagination:
+  pagerSize: 10
+
+taxonomies:
+  tag: tags
+  category: categories
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+menu:
+  main:
+    - identifier: posts
+      name: "文章"
+      url: "/posts/"
+      weight: 10
+    - identifier: archives
+      name: "归档"
+      url: "/archives/"
+      weight: 20
+    - identifier: tags
+      name: "标签"
+      url: "/tags/"
+      weight: 30
+    - identifier: search
+      name: "搜索"
+      url: "/search/"
+      weight: 40
+
+params:
+  env: production
+  description: "信息源、阅读清单，以及值得留下的想法。"
+  author: "iruhh"
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  TocOpen: false
+  ShowShareButtons: false
+  ShowRssButtonInSectionTermList: true
+  homeInfoParams:
+    Title: "记录与整理"
+    Content: "信息源、阅读清单，以及值得留下的想法。"
+  socialIcons:
+    - name: github
+      title: "GitHub"
+      url: "https://github.com/iruhh"
+  assets:
+    disableHLJS: true
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: false
+  highlight:
+    noClasses: false
+    codeFences: true
+    guessSyntax: false
+    lineNos: false
+
+minify:
+  disableXML: true
+  minifyOutput: true
