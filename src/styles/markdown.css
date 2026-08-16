@@ -30,31 +30,41 @@
 		}
 
 		a {
-			text-decoration: underline transparent 0.05em;
+			text-decoration: underline var(--secondary-color) 0.05em;
 			text-underline-offset: 0.15em;
-			transition: text-decoration-color 0.15s ease-in-out;
+			transition: text-decoration-color 0.15s ease-in-out, text-decoration-thickness 0.15s ease-in-out;
 
 			&:hover {
 				text-decoration-color: currentColor;
+				text-decoration-thickness: 0.08em;
 			}
 
 			&[target="_blank"]::after {
 				content: "\202F \202F";
+				display: inline-block;
 				white-space: pre;
+				text-decoration: none;
+				font-family: "Blog Link Symbols", sans-serif;
 				font-size: 0.8em;
 				vertical-align: 0.05em;
 			}
 
 			&:not([target="_blank"], [data-footnote-ref], [data-footnote-backref])::after {
 				content: "\202F \202F";
+				display: inline-block;
 				white-space: pre;
+				text-decoration: none;
+				font-family: "Blog Link Symbols", sans-serif;
 				font-size: 0.85em;
 				vertical-align: 0.05em;
 			}
 
 			&[href^="mailto:"]::after {
 				content: "\202F󱃝 \202F";
+				display: inline-block;
 				white-space: pre;
+				text-decoration: none;
+				font-family: "Blog Link Symbols", sans-serif;
 				font-size: 0.9em;
 				vertical-align: -0.1em;
 			}
@@ -72,6 +82,7 @@
 				&::after {
 					content: "󰌷 ";
 					margin: 0 0.3em;
+					font-family: "Blog Link Symbols", sans-serif;
 					font-size: 0.8em;
 					font-weight: normal;
 					opacity: 0;
@@ -95,6 +106,14 @@
 		ul,
 		ol {
 			padding-inline-start: 1.2em;
+
+			li + li {
+				margin-top: 0.35em;
+			}
+
+			li > :is(ul, ol) {
+				margin-top: 0.3em;
+			}
 		}
 
 		.contains-task-list {

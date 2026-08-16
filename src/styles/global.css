@@ -1,5 +1,13 @@
 @import "tailwindcss";
 
+@font-face {
+	font-family: "Blog Link Symbols";
+	src: url("/fonts/SymbolsNerdFont-Regular.ttf") format("truetype");
+	font-style: normal;
+	font-weight: normal;
+	font-display: block;
+}
+
 @plugin "@iconify/tailwind4" {
 	prefixes: lucide, simple-icons, fa6-brands;
 }
