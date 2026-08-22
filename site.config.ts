@@ -2,7 +2,7 @@ import siteConfig from "./src/lib/config";
 
 const config = siteConfig({
 	title: "拾页札记",
-	prologue: "Keep what is worth returning to.\nWrite what is worth remembering.",
+	prologue: "An observation captures only a fragment of the whole,\nso draw conclusions with care and make the underlying assumptions explicit.",
 	author: {
 		name: "iruhh",
 		link: "https://github.com/iruhh"

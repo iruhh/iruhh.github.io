@@ -26,3 +26,7 @@ top: 1
 ## 阅读清单
 
 记录正在阅读和准备阅读的博客、论文等等，也保留简短的阅读理由。
+
+- [面向 NVIDIA H100 的 CUDA 编程综合课程](https://www.bilibili.com/video/BV1Jgu26sE9j/)
+- [Awesome-ML-SYS-Tutorial](https://github.com/zhaochenyang20/Awesome-ML-SYS-Tutorial)
+- [Multi-GPU Communication: NVLink, PCIe, and NCCL](https://www.abhik.ai/concepts/gpu-computing/multi-gpu-communication)
