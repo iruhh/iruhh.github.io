@@ -4,11 +4,9 @@ about:
 contents: 目录
 home:
   heatmap:
-    empty: 无字
-    jotting:
-      other: 随笔 {count} 则
-    note:
-      other: 文记 {count} 篇
+    commit:
+      other: 提交 {count} 次
+    empty: 无提交
   latest: 最新内容
   prefaces: 序文一览
 jotting:

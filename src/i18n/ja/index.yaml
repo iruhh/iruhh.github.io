@@ -4,11 +4,9 @@ about:
 contents: 目次
 home:
   heatmap:
-    empty: 無字
-    jotting:
-      other: 随筆 {count} 葉
-    note:
-      other: 文記 {count} 篇
+    commit:
+      other: コミット {count} 件
+    empty: コミットなし
   latest: 最新記事
   prefaces: 序文歴史
 jotting:

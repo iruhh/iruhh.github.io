@@ -4,13 +4,10 @@ about:
 contents: Contents
 home:
   heatmap:
-    empty: No words
-    jotting:
-      one: '{count} jotting'
-      other: '{count} jottings'
-    note:
-      one: '{count} note'
-      other: '{count} notes'
+    commit:
+      one: '{count} commit'
+      other: '{count} commits'
+    empty: No commits
   latest: Latest
   prefaces: Prefaces
 jotting:
