@@ -28,5 +28,9 @@ top: 1
 记录正在阅读和准备阅读的博客、论文等等，也保留简短的阅读理由。
 
 - [面向 NVIDIA H100 的 CUDA 编程综合课程](https://www.bilibili.com/video/BV1Jgu26sE9j/)
+- [03 - 硬件视角的操作系统（2026 南京大学操作系统原理）](https://www.bilibili.com/video/BV18fcozAEsy/)
 - [Awesome-ML-SYS-Tutorial](https://github.com/zhaochenyang20/Awesome-ML-SYS-Tutorial)
 - [Multi-GPU Communication: NVLink, PCIe, and NCCL](https://www.abhik.ai/concepts/gpu-computing/multi-gpu-communication)
+  - [CUDA Context vs Streams vs MPS: Process Isolation, Concurrency, and Multi-Tenancy](https://www.abhik.ai/concepts/gpu-computing/cuda-context-vs-streams)
+  - [NUMA Architecture](https://www.abhik.ai/concepts/systems/numa-architecture)
+  - ![GPU 与系统概念关联图](/images/reading/gpu-concepts-map.png)
